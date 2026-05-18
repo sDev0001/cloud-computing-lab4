@@ -1,3 +1,4 @@
 Continut initial f2
 linia 1 din feature2
 linia 2 din feature2
+linia 3 din feature2
